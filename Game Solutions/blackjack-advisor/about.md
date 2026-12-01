@@ -1,4 +1,4 @@
-# 🃏 [Blackjack Strategy Advisor](/Game%20Solutions/blackjack_advisor/blackjack_strategy_advisor.py)
+# 🃏 [Blackjack Strategy Advisor](/Game%20Solutions/blackjack-advisor/blackjack_strategy_advisor.py)
 I always wanted to know the mathematically optimal move in Blackjack based on probabilities rather than pure luck. To solve this, I built a script that replicates the game's core matrix rules. This tool calculates whether to hit, stand, or double down, helping players significantly reduce the house edge.
 
 ## 💻 Code and Logic
